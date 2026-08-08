@@ -42,11 +42,6 @@ I continuously work on improving my programming, problem-solving, and developmen
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-### ☁️ Cloud
-
-- ☁️ Cloud Computing
-- 🌐 Cloud-based application development
-- 📦 Deployment and hosting
 
 ---
 
@@ -90,7 +85,11 @@ I have solved **300+ problems on LeetCode**.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=divyansh-bhardwaj-01&show_icons=true&theme=tokyonight" alt="GitHub Stats">
+  <img src="https://github-readme-stats.vercel.app/api?username=divyansh-bhardwaj-01&show_icons=true&theme=tokyonight&hide_border=true" alt="Divyansh's GitHub Stats">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyansh-bhardwaj-01&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
 </p>
 
 ---
