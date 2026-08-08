@@ -85,13 +85,20 @@ I have solved **300+ problems on LeetCode**.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=divyansh-bhardwaj-01&show_icons=true&theme=tokyonight&hide_border=true" alt="Divyansh's GitHub Stats">
+  <img src="https://github-readme-stats.vercel.app/api?username=divyansh-bhardwaj-01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Divyansh's GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyansh-bhardwaj-01&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=divyansh-bhardwaj-01&theme=tokyonight&hide_border=true" alt="Divyansh's GitHub Streak" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyansh-bhardwaj-01&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=divyansh-bhardwaj-01&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
+</p>
 ---
 
 ## 🎯 Goals
