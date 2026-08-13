@@ -6,7 +6,7 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Divyansh Bhardwaj**, a Computer Science student specializing in **Cloud Computing**.
+Hello! I'm **Divyansh Bhardwaj**, a Computer Science student specializing in **Cloud Computing and Devops**.
 
 I am passionate about software development and enjoy creating modern, responsive, and user-friendly web applications.
 
@@ -110,15 +110,7 @@ I have solved **300+ problems on LeetCode**.
 - 🌐 Contribute to open-source projects
 - 📚 Keep learning and improving every day
 
----
 
-## 🌐 Portfolio
-
-<p align="center">
-
-👉 **[divyanshbportfolio.netlify.app](https://divyanshbportfolio.netlify.app/)**
-
-</p>
 
 ---
 
