@@ -1,6 +1,6 @@
 # 💫 Divyansh Bhardwaj — Portfolio
 
-🌐 **[Visit My Live Portfolio](https://revised-portfolio-duxh.onrender.com)**
+🌐 **[Visit My Live Portfolio](https://revised-portfolio-public.vercel.app/)**
 
 
 ---
